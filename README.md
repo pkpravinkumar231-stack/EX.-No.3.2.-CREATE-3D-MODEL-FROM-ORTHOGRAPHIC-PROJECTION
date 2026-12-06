@@ -19,27 +19,27 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 1. Launch Autodesk Fusion 360 and open a fresh design.
 2. Select the Create Sketch command and choose the Front Plane.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183429.png)
 
 ### Step 2: Drawing the Basic Geometry
 
 1. Construct a 420 mm line using the Midpoint Line option.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183432.png)
 
 2. Draw a circle of radius 110 mm at the origin.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183435.png)
 
 3. Create a 120 mm × 120 mm square using the Midpoint Rectangle tool.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183438.png)
 
 ### Step 3: Trimming the Profile
 
 1. Apply the Trim tool to remove the unwanted portions of the circle and square.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183441.png)
 
 2. Keep the required half-sections to form the specified open profile.
 
@@ -48,13 +48,13 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 1. Select the completed sketch profile.
 2. Extrude the selected geometry to a distance of 150 mm.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183445.png)
 
 ### Step 5: Setting Up the Offset Plane
 
 1. Navigate to the Construct toolbar and choose Offset Plane.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183449.png)
 
 2. Select the reference plane and specify an offset distance of 100 mm.
 3. Apply the settings to generate the new plane.
@@ -64,7 +64,8 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 1. Open a sketch on the offset plane.
 2. Draw a rectangle measuring 120 mm × 30 mm.
 
-![image alt]()
+![image alt](
+https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183452.png)
 
 3. Finish the sketch and apply an extrusion of 150 mm.
 
@@ -73,7 +74,7 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 1. Select the top face of the component and orient the model to Top View.
 2. Create a centre-positioned circle with a diameter of 40 mm.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183455.png)
 
 3. Extrude the circular profile inward to produce the opening.
 
@@ -81,11 +82,11 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 1. Choose Mirror from the Create toolbar.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183459.png)
 
 2. Select Bodies as the object type and identify the required body.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183501.png)
 
 3. Specify the suitable mirror plane.
 4. Execute the command to reproduce the geometry on the opposite side.
@@ -104,7 +105,7 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 1. Enter the Drawing workspace and select the ISO standard.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183510.png)
 
 2. Insert the isometric view of the completed component.
 
@@ -124,11 +125,9 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 ### 3D Model
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183516.png)
 
-### 2D Engineering Drawing
-
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.-No.3.2.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b51dcfb062a6f70660b941d73aca105ca144f9d8/Screenshot%202026-12-06%20183522.png)
 
 ## RESULT
 
