@@ -1,50 +1,135 @@
-# EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
-## AIM:
-To create a 3D model from given orthographic projection.
 
-## REQUIREMENTS:
-1. Autodesk fusion 360
+# Ex.No.-3.2 - Create 3D Model from Orthographic Projection
+
+## AIM
+
+To sketch the given drawing with dimensions using Fusion 360 tool.
+
+## REQUIREMENTS
+
+1. Autodesk Fusion 360
 2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16 GB of RAM (Integrated graphics recommend 2 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload.
 
-## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+## PROCEDURE
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+### Step 1: Starting a New Sketch
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+1. Launch Autodesk Fusion 360 and open a fresh design.
+2. Select the Create Sketch command and choose the Front Plane.
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+![image alt]()
 
-5.	Use inspect feature to measure the dimensions of sketch.
+### Step 2: Drawing the Basic Geometry
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+1. Construct a 420 mm line using the Midpoint Line option.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+![image alt]()
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
+2. Draw a circle of radius 110 mm at the origin.
 
-7.	Use extrude option to convert 3D model from sketch
+![image alt]()
 
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+3. Create a 120 mm × 120 mm square using the Midpoint Rectangle tool.
 
+![image alt]()
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+### Step 3: Trimming the Profile
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+1. Apply the Trim tool to remove the unwanted portions of the circle and square.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+![image alt]()
 
-## OUTPUT:
+2. Keep the required half-sections to form the specified open profile.
 
-## RESULT:
-Thus, 3D model is created from orthographic projection.
+### Step 4: Creating the Main Solid
 
+1. Select the completed sketch profile.
+2. Extrude the selected geometry to a distance of 150 mm.
 
+![image alt]()
 
+### Step 5: Setting Up the Offset Plane
+
+1. Navigate to the Construct toolbar and choose Offset Plane.
+
+![image alt]()
+
+2. Select the reference plane and specify an offset distance of 100 mm.
+3. Apply the settings to generate the new plane.
+
+### Step 6: Modelling the Rectangular Extension
+
+1. Open a sketch on the offset plane.
+2. Draw a rectangle measuring 120 mm × 30 mm.
+
+![image alt]()
+
+3. Finish the sketch and apply an extrusion of 150 mm.
+
+### Step 7: Forming the First Hole
+
+1. Select the top face of the component and orient the model to Top View.
+2. Create a centre-positioned circle with a diameter of 40 mm.
+
+![image alt]()
+
+3. Extrude the circular profile inward to produce the opening.
+
+### Step 8: Applying the Mirror Operation
+
+1. Choose Mirror from the Create toolbar.
+
+![image alt]()
+
+2. Select Bodies as the object type and identify the required body.
+
+![image alt]()
+
+3. Specify the suitable mirror plane.
+4. Execute the command to reproduce the geometry on the opposite side.
+
+### Step 9: Adding the Upper Hole
+
+1. Select the upper surface of the bridge-like structure.
+2. Create a circle of diameter 20 mm at the centre.
+3. Complete the sketch and extrude inward to form the second hole.
+
+### Step 10: Finalising the Component
+
+1. Save the final design.
+
+### Step 11: Creating the Engineering Drawing
+
+1. Enter the Drawing workspace and select the ISO standard.
+
+![image alt]()
+
+2. Insert the isometric view of the completed component.
+
+### Step 12: Producing Orthographic Views
+
+1. Use the Projected View command to generate the required views.
+2. Obtain the Front, Right and Top Views.
+3. Position the views neatly on the drawing sheet.
+
+### Step 13: Dimensioning the Drawing
+
+1. Mark the overall measurements using Linear Dimensions.
+2. Specify the circular measurements using Diameter and Radius Dimensions.
+3. Review the drawing and complete the dimensioning process.
+
+## OUTPUT
+
+### 3D Model
+
+![image alt]()
+
+### 2D Engineering Drawing
+
+![image alt]()
+
+## RESULT
+
+Thus the given sketch is drawn and drafted using Fusion 360 tool.
